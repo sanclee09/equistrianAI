@@ -1,0 +1,2 @@
+cond_id,horse_id,date,mood,appetite,leg_swelling,lameness,respiration_recovery_min,notes
+1,1,2025-11-29,4,5,False,False,5.0,
